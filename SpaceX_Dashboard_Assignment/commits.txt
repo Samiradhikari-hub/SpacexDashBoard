@@ -1,0 +1,6 @@
+ Initial commit
+- Added HTML structure and layout
+- Integrated SpaceX API fetch
+- Built charts with dc.js
+- Applied dark theme and responsive layout
+- Final polish and cleanup
